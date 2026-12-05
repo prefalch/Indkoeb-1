@@ -1,0 +1,14 @@
+SÅDAN LAVER DU EN APK
+=====================
+1. Installer Android Studio (gratis): https://developer.android.com/studio
+2. Pak zip-filen ud, og vælg File > Open i Android Studio. Peg på mappen "Indkoebsliste".
+3. Vent mens Android Studio henter det nødvendige (Gradle sync) - første gang tager det et par minutter og kræver internet.
+4. Vælg Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Klik "locate" i beskeden nederst til højre. Filen hedder app-debug.apk
+   (ligger i app/build/outputs/apk/debug/).
+6. Send filen til din telefon (USB, mail eller Google Drive) og åbn den.
+   Android spørger om lov til at installere fra ukendte kilder - tillad det for den app, du åbner filen fra.
+
+Alternativt: tilslut telefonen med USB (med USB-fejlfinding slået til) og tryk på den grønne Run-knap.
+
+Debug-APK'en er automatisk signeret og kan installeres direkte.

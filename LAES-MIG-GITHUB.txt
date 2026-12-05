@@ -1,0 +1,15 @@
+SÅDAN FÅR DU EN APK VIA GITHUB (uden Android Studio)
+====================================================
+1. Opret en gratis konto på github.com og log ind.
+2. Tryk på + øverst til højre > New repository. Navn: indkoebsliste. Tryk Create repository.
+3. Tryk "uploading an existing file". Pak zip-filen ud på din computer, åbn mappen
+   Indkoebsliste og træk ALT indholdet ind i browseren (ikke selve zip-filen).
+   Tryk Commit changes.
+4. Tjek at filen .github/workflows/build.yml er med. Hvis ikke:
+   Add file > Create new file, skriv navnet  .github/workflows/build.yml
+   og indsæt indholdet fra filen. Tryk Commit changes.
+5. Gå til fanen Actions. Bygningen starter selv (tager ca. 5 minutter).
+   Hvis den ikke gør, vælg "Byg APK" til venstre > Run workflow.
+6. Når den har et grønt flueben: klik på kørslen, og hent "Indkoebsliste-apk"
+   nederst under Artifacts. Pak zip-filen ud - der ligger app-debug.apk.
+7. Send APK'en til telefonen og åbn den. Tillad installation fra ukendte kilder.
